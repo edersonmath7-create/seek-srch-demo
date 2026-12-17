@@ -2,7 +2,9 @@
 
 **Abrir:** https://edersonmath7-create.github.io/seek-srch-demo/
 
-Doze meses de estrutura em quatro mercados: XAUUSD, EURUSD, EURGBP e USDJPY, de janeiro a dezembro de 2024, confrontados com 2017 a 2023. Funciona no computador e no celular. Também em [PDF](apresentacao.pdf), com 7 páginas.
+O canal, ano contra ano: XAUUSD, EURUSD, EURGBP e USDJPY, de 2019 a 2026, com botões de ativo, anos e alvo. Funciona no computador e no celular. O EURUSD não tem dados de 2020 a 2023.
+
+Estudo anterior: [doze meses de estrutura](https://edersonmath7-create.github.io/seek-srch-demo/doze-meses.html), também em [PDF](apresentacao.pdf).
 
 ## Testar no MetaTrader 5
 
