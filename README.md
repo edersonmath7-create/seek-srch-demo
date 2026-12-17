@@ -2,9 +2,9 @@
 
 **Abrir:** https://edersonmath7-create.github.io/seek-srch-demo/
 
-O canal, ano contra ano: XAUUSD, EURUSD, EURGBP e USDJPY, de 2019 a 2026, com botões de ativo, anos e alvo. Funciona no computador e no celular. O EURUSD não tem dados de 2020 a 2023.
+Doze meses de estrutura em quatro mercados: XAUUSD, EURUSD, EURGBP e USDJPY, de janeiro a 16 de dezembro de 2026. Funciona no computador e no celular.
 
-Estudo anterior: [doze meses de estrutura](https://edersonmath7-create.github.io/seek-srch-demo/doze-meses.html), também em [PDF](apresentacao.pdf).
+Também em [PDF](apresentacao.pdf).
 
 ## Testar no MetaTrader 5
 
@@ -18,6 +18,6 @@ Versão 4.52, de 17/12/2026. SHA-256: `5503c7eac5bdbe3f0e771063e2ddb9ce37cf6adb6
 
 ## O que é
 
-O SEEK.srch é um indicador de leitura do gráfico. Não envia ordens e não indica compra ou venda. Nos testes, o rompimento, sozinho, não superou o acaso.
+O SEEK.srch é um indicador de leitura do gráfico. Desenha o canal de abertura (CA), o C1 e as expansões com a mesma regra em todo mercado. Não envia ordens e não indica compra ou venda.
 
 Material de estudo. Não é recomendação de investimento nem promessa de resultado.
