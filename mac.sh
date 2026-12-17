@@ -1,12 +1,13 @@
 #!/bin/bash
 # Instala o SEEK.srch demo no MetaTrader 5 do Mac: acha toda pasta MQL5/Indicators e copia o arquivo. Nao mexe em mais nada.
+# Acha: MT5 oficial (.dmg), CrossOver, Whisky, PlayOnMac, Wineskin, Wine do Homebrew (~/.wine) e outras pastas wine.
 URL=https://edersonmath7-create.github.io/seek-srch-demo/SEEK.srch-demo.ex5
 n=0
-for b in "$HOME/Library/Application Support" "$HOME/.wine"; do
+for b in "$HOME/Library/Application Support" "$HOME/.wine" "$HOME/Library/PlayOnMac" "$HOME/Library/Containers/com.isaacmarovitz.Whisky" "$HOME/Applications" "/Applications" "$HOME/Wine Files" "$HOME/.local/share/wineprefixes"; do
   [ -d "$b" ] || continue
   while IFS= read -r d; do
     if curl -fsSL -o "$d/SEEK.srch-demo.ex5" "$URL"; then n=$((n+1)); echo "SEEK instalado em: $d"; fi
-  done < <(find "$b" -type d -path "*/MQL5/Indicators" 2>/dev/null)
+  done < <(find "$b" -maxdepth 14 -type d -path "*/MQL5/Indicators" 2>/dev/null)
 done
 echo
 if [ $n -gt 0 ]; then
