@@ -10,11 +10,11 @@ Estudo anterior: [doze meses de estrutura](https://edersonmath7-create.github.io
 
 1. No computador, baixe o [SEEK.srch-demo.ex5](https://edersonmath7-create.github.io/seek-srch-demo/SEEK.srch-demo.ex5).
 2. No MT5, abra Arquivo > Abrir Pasta de Dados > MQL5 > Indicators e cole o arquivo.
-3. Reinicie o MT5 e arraste o SEEK para um gráfico M5.
+3. Reinicie o MT5 e arraste o SEEK para um gráfico M5. Se não abrir, atualize o MT5 em Ajuda > Verificar atualizações.
 
 Estudado em XAUUSD, EURUSD, EURGBP e USDJPY. O dia começa à meia-noite do servidor: em outra corretora, o canal pode ser diferente. Só o indicador compilado é distribuído, sem o código-fonte.
 
-SHA-256: `0f5631d265923edf047b0be190a1e9d43cca38abc506b507bc04d8a5eeea4f77`
+Versão 4.52, de 17/12/2026. SHA-256: `5503c7eac5bdbe3f0e771063e2ddb9ce37cf6adb6152ded22724f41a97433e21`
 
 ## O que é
 
