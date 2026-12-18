@@ -14,7 +14,7 @@ Também em [PDF](apresentacao.pdf).
 
 Estudado em XAUUSD, EURUSD, EURGBP e USDJPY. O dia começa à meia-noite do servidor: em outra corretora, o canal pode ser diferente. Só o indicador compilado é distribuído, sem o código-fonte.
 
-Versão 4.58, de 17/12/2026. SHA-256: `0933557a545431fbfcca2c987954ccbe2cbc2956911475d7bd4d094975dcb581`
+Versão 4.59, de 17/12/2026. SHA-256: `ef17de7d1b2444ac5f99cd984907400a93f2ff7669343b3e969d8b6b2270407e`
 
 ## O que é
 
